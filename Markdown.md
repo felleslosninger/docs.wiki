@@ -1,6 +1,8 @@
-Innholdet på disse sidene er skrevet i markdown, og alle filer har etternavnet .md eller .markdown
+Innholdet på disse sidene er skrevet i markdown, og alle filer har etternavnet .md eller .markdown. Markdown er et såkalt "lightweight markup language"
 
 Siden [Mastering markdown](https://guides.github.com/features/mastering-markdown/) inneholder enkel veileder og gode eksempler på standard markdown, samt den utvidete markdown funksjonaliteten som benyttes i GitHub (GitHub Flavored Markdown (GFM)).
+
+Andre nyttige sider er [Markdown Guide](https://www.markdownguide.org/basic-syntax/).
 
 ## Verktøy
 
