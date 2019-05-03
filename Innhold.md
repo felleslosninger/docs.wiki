@@ -31,7 +31,7 @@ product: elma
 ---
 ```
 
-For å vis verdien av en front matter variabel, benytter Jekyll et språk som kalles [Liquid](https://shopify.github.io/liquid/).
+For å vise verdien av en front matter variabel, benytter Jekyll et språk som kalles [Liquid](https://shopify.github.io/liquid/).
 
 Man kan vise verdien av en variabel ved å omgi den med to krøll-paranteser slik:
 
