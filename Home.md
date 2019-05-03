@@ -7,9 +7,9 @@ Strukturen på siden er bygget opp slik
 <div class="language-sh highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb"></span>
 ├── _config.yml - konfigurasjonsinformasjon for siden
 ├── _data
-|   └── inneholder ulike metadata filer i yaml format, eksempelvis de ulike tekstene som benyttes i sidemenyen
+|   └── inneholder ulike metadata filer i yaml format.
 ├── _docs
-|   └── Denne mappen inneholder undermapper for de ulike produktene, og under der ligger de tilhørende markdown filene
+|   └── Denne mappen inneholder selve det tekstilge innholdet på siden (markdown filene)
 ├── _includes
 |   └── Denne mappen inneholder filer som inkluderes i layout dokumentene.
 ├── _layouts
@@ -17,7 +17,7 @@ Strukturen på siden er bygget opp slik
 ├── _sass
 |   └── Ulike stylesheet filer som .scss finnes i denne mappen
 ├── _site
-|   └── Innhold i denne mappen re-genereres for hver gang siden bygges, og er det som faktisk publiseres.
+|   └── Innholdet re-genereres for hver gang siden bygges, og er det som publiseres.
 ├── assets
 |   └── Her finnes stylesheet (css) og ulike javascript som benyttes på siden.
 ├── images
