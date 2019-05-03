@@ -26,7 +26,7 @@ Strukturen på siden er bygget opp slik
 └── index.md - Innholdsfil for hovedsiden eller landingssiden.
 </code></pre></div></div>
 
-I tillegg finnes det en readme fil, som er den teksten som ligger på hovedsiden i selve GitHub repoet, denne publiseres ikke. Det ligger også noen lisens filer og code of conduct som ikke publiseres, men som følger med themet som er benyttet.
+I tillegg finnes det en readme fil og noen lisensfiler som ikke publiseres, samt noen jekyll metadatafiler som starter med punktum (eksempel .gitignore) 
 
 Ytterligere informasjon og detaljer vedr GitHub Pages og Jekyll finnes her:
 * https://help.github.com/en/articles/about-github-pages-and-jekyll
