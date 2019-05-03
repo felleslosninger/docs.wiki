@@ -42,7 +42,7 @@ Man kan vise verdien av en variabel ved å omgi den med to krøll-paranteser sli
 Det er også mulig å bygge opp logiske utsagn (if-statement for eksempel)
 
 ```Liquid
-{% if site.glossary == true %}
-<li>{% include glossary.html %}</li>
+{% if page.search == true %}
+<li>{% include search.html %}</li>
 {% endif %}
 ```
