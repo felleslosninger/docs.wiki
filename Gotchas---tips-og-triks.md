@@ -2,7 +2,9 @@
 Døme frå _data/elma_sidebar.yml: 
 > sidebarTitle: ELMA
 > folders:
+
 > - title: ELMA documentation
+
 >   folderitems:
 >   ...
 >   - title: REST API
