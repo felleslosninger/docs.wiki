@@ -1,5 +1,5 @@
 # Unngå følgande mellomrom i YAML-filer
-Døme: 
+Døme frå _data/elma_sidebar.yml: 
 > sidebarTitle: ELMA
 > folders:
 > - title: ELMA documentation
