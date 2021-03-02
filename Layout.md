@@ -19,7 +19,7 @@ Eksempelvis har alle disse tre sidene den samme toppnavigasjonen, og den inklude
 # Stylesheet (css/scss)
 
 Styling skjer ved bruk av css/scss, og i mappen `assets/css` ligger main.css som importerer de scss'er som ligger i `_sass` mappen. Filen `assets/css/user_defined_web_styles.css`
-inneholder de endringer som er gjort for å tilpasse utseendet av siden til Difi's profilveileder, og det som ligger her, overstyrer det som ligger i de andre stylesheet-filene. Så dersom man ønsker å endre utseende på for eksempel nivå 2 overskrifter, gjøres dette i denne filen. På den måten opprettholdes orginalen, og det er enkelt å finne tilbake til de endringer som er gjort av dette prosjektet.
+inneholder de endringer som er gjort for å tilpasse utseendet av siden til Digdirs profilveileder, og det som ligger her, overstyrer det som ligger i de andre stylesheet-filene. Så dersom man ønsker å endre utseende på for eksempel nivå 2 overskrifter, gjøres dette i denne filen. På den måten opprettholdes orginalen, og det er enkelt å finne tilbake til de endringer som er gjort av dette prosjektet.
 
 # Javascript (js)
 
