@@ -35,7 +35,8 @@ Parametrene "title" og "produckt" i Front matter styrer det som legger seg i nav
 Verdien i "title" blir skrevet først på sida, der etter verdien i "summary"
  
 
-```* TOC
+```
+* TOC
 {:toc}
 ```
 skriver innholdsliste med overskrift "Innhold" først
