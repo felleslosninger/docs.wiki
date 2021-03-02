@@ -32,7 +32,14 @@ product: elma
 ```
 
 Parametrene "title" og "produckt" i Front matter styrer det som legger seg i navnet på sida (med | som skille)
+Verdien i "title" blir skrevet først på sida, der etter verdien i "summary"
+ 
 
+```* TOC
+{:toc}
+```
+skriver innholdsliste med overskrift "Innhold" først
+ 
 For å vise verdien av en front matter variabel, benytter Jekyll et språk som kalles [Liquid](https://shopify.github.io/liquid/).
 
 Man kan vise verdien av en variabel ved å omgi den med to krøll-paranteser slik:
