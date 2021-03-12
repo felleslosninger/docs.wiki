@@ -31,7 +31,7 @@ product: elma
 ---
 ```
 
-Parametrene "title" og "produckt" i Front matter styrer det som legger seg i navnet på sida (med | som skille)
+Parametrene "title" og "product" i Front matter styrer det som legger seg i navnet på sida (med | som skille)
 Verdien i "title" blir skrevet først på sida, der etter verdien i "summary"
  
 
