@@ -6,7 +6,7 @@ Når ein lenka til eit anker på ei side, så havna ein under tittelen til anker
 
 # 07.03.2022
 
-Endring i innebygd søkementert i digdir Docs. "lunr" var opprinnelig i bruk, men det er problem med pre-indeksering client-side. Erstattet med SimpleJekyllSearch, som pre-indekserer dokumenter og produserer raske svar tilbake ettersom det vil skje på klienten. 
+Endring i innebygd søk som var implementert i Digdir Docs. "lunr" var opprinnelig i bruk, men det er problem med pre-indeksering client-side. Erstattet med SimpleJekyllSearch, som pre-indekserer dokumenter og produserer raske svar tilbake ettersom det vil skje på klienten. 
 
 
 
