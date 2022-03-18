@@ -1,4 +1,4 @@
-# 18.03.202
+# 18.03.2022
 
 Når ein lenka til eit anker på ei side, så havna ein under tittelen til ankeret istadenfor akkurat på ankeret, slik at det blir litt vanskelig å forstå kontekst. La til ein scroll-padding offset i CSS for å fikse dette. Og styla også table of contents i toppen slik at den fekk litt meir luft.
 
