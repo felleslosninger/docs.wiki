@@ -1,4 +1,17 @@
-02/02/2022
+# 18.03.202
+
+Når ein lenka til eit anker på ei side, så havna ein under tittelen til ankeret istadenfor akkurat på ankeret, slik at det blir litt vanskelig å forstå kontekst. La til ein scroll-padding offset i CSS for å fikse dette. Og styla også table of contents i toppen slik at den fekk litt meir luft.
+
+***
+
+# 07.03.2022
+
+Endring i innebygd søkementert i digdir Docs. "lunr" var opprinnelig i bruk, men det er problem med pre-indeksering client-side. Erstattet med SimpleJekyllSearch, som pre-indekserer dokumenter og produserer raske svar tilbake ettersom det vil skje på klienten. 
+
+
+***
+
+# 02.02.2022
 
 På grunn av den utrolige store mengden intern-linking av dokumenter i repoet “docs.digdir.no” så
 måtte det skrives en algoritme som kunne ta for seg dette på en automatisk måte.
